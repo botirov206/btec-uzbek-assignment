@@ -1,0 +1,9 @@
+from: markdown
+to: docx
+standalone: true
+wrap: none
+toc: true
+number-sections: true
+columns: 100
+metadata:
+  lang: uz
